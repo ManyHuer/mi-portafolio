@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV · Manuel Antonio García Huerta</title>
+<meta name="description" content="Currículum de Manuel Antonio García Huerta, desarrollador full-stack en Guadalajara, México.">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #f4f1ea;
+    --paper-deep: #ebe6db;
+    --ink: #161513;
+    --body: #38342e;
+    --muted: #6f6a60;
+    --rule: #d5cec0;
+    --amber: #ff6b3d;
+    --amber-ink: #a63a1f;
+    --serif: "Fraunces", Georgia, serif;
+    --sans: "Inter Tight", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    padding: 28px 20px 64px;
+    background: var(--paper-deep);
+    color: var(--body);
+    font-family: var(--sans);
+    font-size: 13.5px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--ink); }
+
+  .toolbar {
+    width: min(100%, 860px);
+    margin: 0 auto 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+  }
+
+  .toolbar__hint { color: var(--muted); }
+
+  .toolbar__actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+  .toolbar a,
+  .toolbar button {
+    display: inline-flex;
+    align-items: center;
+    min-height: 38px;
+    padding: 0 14px;
+    border: 1px solid var(--ink);
+    background: transparent;
+    color: var(--ink);
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color .2s ease, color .2s ease;
+  }
+
+  .toolbar button {
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  .toolbar a:hover { background: var(--ink); color: var(--paper); }
+  .toolbar button:hover { background: transparent; color: var(--ink); }
+
+  .page {
+    width: min(100%, 860px);
+    margin: 0 auto;
+    background: var(--paper);
+    border: 1px solid #dcd5c7;
+    padding: 48px 52px 44px;
+  }
+
+  .name {
+    margin: 0;
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 1.02;
+    letter-spacing: -.025em;
+    color: var(--ink);
+  }
+
+  .role {
+    margin: 10px 0 0;
+    font-family: var(--mono);
+    font-size: 10.5px;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--amber-ink);
+  }
+
+  .contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px solid var(--ink);
+    font-size: 12.5px;
+    color: var(--body);
+  }
+
+  .contact span,
+  .contact a { white-space: nowrap; }
+
+  .contact a {
+    text-decoration: none;
+    border-bottom: 1px solid var(--rule);
+    transition: border-color .2s ease;
+  }
+
+  .contact a:hover { border-color: var(--ink); }
+
+  .section {
+    margin-top: 30px;
+  }
+
+  .section-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 14px;
+    font-family: var(--mono);
+    font-size: 9.5px;
+    font-weight: 500;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--ink);
+  }
+
+  .section-title::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--rule);
+  }
+
+  .profile p {
+    margin: 0 0 9px;
+    max-width: 92ch;
+    font-size: 13px;
+  }
+
+  .profile p:last-child { margin-bottom: 0; }
+
+  .job {
+    display: grid;
+    grid-template-columns: 148px 1fr;
+    gap: 20px;
+    padding: 14px 0;
+    border-top: 1px solid var(--rule);
+  }
+
+  .job:first-of-type { border-top: 1px solid var(--ink); }
+
+  .job__date {
+    font-family: var(--mono);
+    font-size: 9.5px;
+    letter-spacing: .05em;
+    text-transform: uppercase;
+    color: var(--amber-ink);
+  }
+
+  .job__place {
+    margin-top: 4px;
+    font-family: var(--mono);
+    font-size: 9px;
+    letter-spacing: .04em;
+    color: var(--muted);
+  }
+
+  .job__role {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: 19px;
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -.01em;
+    color: var(--ink);
+  }
+
+  .job__company {
+    margin: 2px 0 8px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .job ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 4px;
+  }
+
+  .job li {
+    position: relative;
+    padding-left: 14px;
+    font-size: 12.5px;
+    line-height: 1.5;
+  }
+
+  .job li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: .68em;
+    width: 8px;
+    height: 1px;
+    background: #a89f8e;
+  }
+
+  .skills {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  .skills tr { border-top: 1px solid var(--rule); }
+  .skills tr:first-child { border-top: 1px solid var(--ink); }
+
+  .skills th {
+    width: 132px;
+    padding: 8px 16px 8px 0;
+    text-align: left;
+    vertical-align: top;
+    font-family: var(--mono);
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--amber-ink);
+  }
+
+  .skills td {
+    padding: 8px 0;
+    font-size: 12.5px;
+    line-height: 1.5;
+    vertical-align: top;
+  }
+
+  .columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+  }
+
+  .entry-title {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--ink);
+  }
+
+  .entry-meta {
+    margin: 2px 0 0;
+    font-family: var(--mono);
+    font-size: 9.5px;
+    color: var(--muted);
+  }
+
+  .languages {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 5px;
+    font-size: 13px;
+  }
+
+  .languages strong { color: var(--ink); font-weight: 600; }
+
+  .foot {
+    margin-top: 30px;
+    padding-top: 10px;
+    border-top: 1px solid var(--rule);
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    font-family: var(--mono);
+    font-size: 9px;
+    letter-spacing: .06em;
+    color: var(--muted);
+  }
+
+  @media (max-width: 720px) {
+    body { padding: 18px 12px 48px; }
+    .page { padding: 30px 22px 30px; }
+    .name { font-size: 32px; }
+    .job { grid-template-columns: 1fr; gap: 6px; }
+    .job__place { display: inline; margin-left: 8px; }
+    .columns { grid-template-columns: 1fr; gap: 20px; }
+    .contact { gap: 5px 14px; }
+    .skills th { width: 104px; }
+  }
+
+  @media print {
+    @page { size: A4; margin: 12mm; }
+    body {
+      padding: 0;
+      background: #fff;
+      font-size: 10pt;
+    }
+    .toolbar { display: none; }
+    .page {
+      width: 100%;
+      max-width: none;
+      border: 0;
+      padding: 0;
+      background: #fff;
+    }
+    .name { font-size: 30pt; }
+    .section { margin-top: 18px; }
+    .job { break-inside: avoid; padding: 9px 0; }
+    .job__role { font-size: 13.5pt; }
+    .skills-section { break-before: page; }
+    .job li, .profile p, .skills td { font-size: 9pt; line-height: 1.42; }
+    .skills th { font-size: 7.5pt; }
+    a { text-decoration: none; }
+  }
+</style>
+</head>
+<body>
+  <div class="toolbar">
+    <span class="toolbar__hint">A4 · una o dos páginas</span>
+    <div class="toolbar__actions">
+      <button type="button" onclick="window.print()">Descargar PDF</button>
+      <a href="/">Volver al portafolio</a>
+    </div>
+  </div>
+
+  <main class="page">
+    <header>
+      <h1 class="name">Manuel Antonio García Huerta</h1>
+      <p class="role">Ingeniero en Computación · Full-Stack Developer</p>
+      <div class="contact">
+        <span>Guadalajara, Jalisco, México</span>
+        <a href="mailto:manuel.garcia.huer@gmail.com">manuel.garcia.huer@gmail.com</a>
+        <a href="https://wa.me/5213319708970">+52 33 1970 8970</a>
+        <a href="https://github.com/ManyHuer" target="_blank" rel="noopener noreferrer">github.com/ManyHuer</a>
+        <a href="https://www.linkedin.com/in/manuel-antonio-garc%C3%ADa-huerta-a16bb5244/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </header>
+
+    <section class="section profile">
+      <h2 class="section-title">Perfil profesional</h2>
+      <p>Desarrollador full-stack con más de dos años de experiencia construyendo y manteniendo productos web en dos frentes: una plataforma transaccional de producto propio y un ecosistema empresarial de operación interna.</p>
+      <p>Base sólida en frontend con Angular y React, grids de datos, dashboards y librerías de visualización para interfaces de alta densidad. Del lado del servidor, APIs REST con Node.js, Express, Sequelize y MySQL, autenticación por tokens, permisos por rol y migraciones versionadas. Experiencia reciente en analítica de negocio, automatización con modelos de lenguaje y pruebas automatizadas en flujos críticos.</p>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Experiencia profesional</h2>
+
+      <article class="job">
+        <div>
+          <p class="job__date">Abr 2026 – Presente</p>
+          <p class="job__place">Híbrido · Guadalajara</p>
+        </div>
+        <div>
+          <h3 class="job__role">Middle Full-Stack Developer</h3>
+          <p class="job__company">Garantía Leasing</p>
+          <ul>
+            <li>APIs REST con Node.js, Express, Sequelize y MySQL bajo arquitectura por capas, con permisos por rol y migraciones versionadas.</li>
+            <li>Dashboards y vistas analíticas con AG Grid, ApexCharts, ECharts y Chart.js: series temporales, comparativos, filtros y conciliación de datos.</li>
+            <li>Integraciones con Freshchat, WhatsApp, Twilio, AWS S3 y Nodemailer; automatización de importación, exportación y webhooks.</li>
+            <li>Pruebas unitarias, de integración y E2E con Playwright y Puppeteer. IA aplicada con OpenAI, Google AI y LangChain para clasificación y generación de respuestas.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <div>
+          <p class="job__date">Dic 2025 – Abr 2026</p>
+          <p class="job__place">Híbrido</p>
+        </div>
+        <div>
+          <h3 class="job__role">Middle Full-Stack Developer</h3>
+          <p class="job__company">Fresh Funding LLC</p>
+          <ul>
+            <li>Dashboards de analítica interna con React, Angular y Material UI para visualizar métricas operativas y reportes.</li>
+            <li>Tablas avanzadas con AG Grid: paginación, ordenamiento, filtros y exportación a Excel.</li>
+            <li>Visualización con ApexCharts y consumo de APIs REST; filtrado por usuario y fecha.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <div>
+          <p class="job__date">Mar 2025 – Dic 2025</p>
+          <p class="job__place">Híbrido</p>
+        </div>
+        <div>
+          <h3 class="job__role">Full-Stack Developer</h3>
+          <p class="job__company">Fresh Funding LLC</p>
+          <ul>
+            <li>Módulos y mantenimiento de la plataforma transaccional con Angular y Node.js.</li>
+            <li>Integración de DocuSign, Twilio y Freshchat dentro de la plataforma.</li>
+            <li>APIs REST para la comunicación entre frontend y backend; soporte y resolución de tickets en producción.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <div>
+          <p class="job__date">Abr 2024 – Mar 2025</p>
+          <p class="job__place">Zapopan, Jalisco</p>
+        </div>
+        <div>
+          <h3 class="job__role">Becario de desarrollo web</h3>
+          <p class="job__company">Fresh Funding LLC</p>
+          <ul>
+            <li>Mantenimiento de interfaces y componentes reutilizables.</li>
+            <li>Consumo y desarrollo inicial de APIs REST.</li>
+            <li>Soporte a funcionalidades existentes y resolución de incidencias.</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <section class="section skills-section">
+      <h2 class="section-title">Habilidades técnicas</h2>
+      <table class="skills">
+        <tbody>
+          <tr>
+            <th scope="row">Frontend</th>
+            <td>Angular, React, TypeScript, JavaScript, HTML5, CSS3, Tailwind, Angular Material, Material UI, Bootstrap</td>
+          </tr>
+          <tr>
+            <th scope="row">Backend</th>
+            <td>Node.js, Express, Sequelize, APIs REST, JWT, control de permisos por roles, PHP, Python (básico)</td>
+          </tr>
+          <tr>
+            <th scope="row">Datos</th>
+            <td>MySQL, modelado de datos, migraciones versionadas, procesos por lotes, AG Grid, ApexCharts, ECharts, Chart.js</td>
+          </tr>
+          <tr>
+            <th scope="row">Integraciones</th>
+            <td>Freshchat, WhatsApp, Twilio, DocuSign, AWS S3, Nodemailer, webhooks, colas de trabajo, Socket.io</td>
+          </tr>
+          <tr>
+            <th scope="row">IA aplicada</th>
+            <td>OpenAI, Google AI, LangChain; clasificación y generación de respuestas en flujos de atención</td>
+          </tr>
+          <tr>
+            <th scope="row">Herramientas</th>
+            <td>Git, Postman, Bruno, Playwright, Puppeteer, Vitest, Scrum, Qlik</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <div class="columns">
+      <section class="section">
+        <h2 class="section-title">Educación</h2>
+        <p class="entry-title">Ingeniería en Computación</p>
+        <p class="entry-meta">Universidad de Guadalajara · CUCEI · 2020 – 2024</p>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">Idiomas</h2>
+        <ul class="languages">
+          <li><strong>Español:</strong> nativo</li>
+          <li><strong>Inglés:</strong> intermedio</li>
+        </ul>
+      </section>
+    </div>
+
+    <footer class="foot">
+      <span>Manuel Antonio García Huerta</span>
+      <span>Actualizado 2026</span>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,211 @@
+{
+  "META": {
+    "TITLE": "Manuel García · Desarrollador Full-Stack",
+    "DESC": "Portafolio de Manuel García, desarrollador full-stack en Guadalajara. APIs, tableros y flujos para plataformas que operan todos los días."
+  },
+  "A11Y": {
+    "SKIP": "Saltar al contenido"
+  },
+  "RAIL": {
+    "LABEL": "Índice del sitio",
+    "NAV_LABEL": "Secciones",
+    "ROLE": "Middle Full-Stack Developer",
+    "CONTACT": "Contacto"
+  },
+  "NAV": {
+    "HOME": "Inicio",
+    "PROJECTS": "Proyectos",
+    "EXPERIENCE": "Experiencia",
+    "TOOLS": "Herramientas",
+    "ABOUT": "Sobre mí",
+    "CONTACT": "Contacto",
+    "MENU": "Menú",
+    "CLOSE": "Cerrar"
+  },
+  "STATUS": {
+    "OPEN": "Abierto a roles Middle Full-Stack"
+  },
+  "CTA": {
+    "PROJECTS": "Ver proyectos",
+    "CV": "Descargar CV"
+  },
+  "ARIA": {
+    "LANG": "Idioma",
+    "EMAIL": "Escribir a manuel.garcia.huer@gmail.com",
+    "WHATSAPP": "WhatsApp de Manuel García",
+    "GITHUB": "GitHub de Manuel García",
+    "LINKEDIN": "LinkedIn de Manuel García",
+    "COPY": "Copiar correo al portapapeles",
+    "REPO": "Ver el repositorio de {{name}}"
+  },
+  "HERO": {
+    "BASE": "Guadalajara, Jalisco, MX",
+    "LINE1": "Desarrollador",
+    "LINE2": "full-stack en",
+    "LINE3": "Guadalajara.",
+    "SUB": "Construyo APIs, tableros y flujos para plataformas que operan todos los días.",
+    "INTRO": "Dos años en producto. Hoy en Garantía Leasing; antes en Fresh Funding. Trabajo con Node.js, MySQL, React y Angular, y con las integraciones que hacen que un flujo llegue al final.",
+    "DIAGRAM_CAPTION": "Flujo de sistema",
+    "DIAGRAM_ARIA": "Diagrama del flujo: cliente, API REST, base de datos e integraciones, con eventos de vuelta al cliente."
+  },
+  "DIAGRAM": {
+    "EVENTS": "EVENTOS",
+    "CLIENT": "CLIENTE",
+    "CLIENT_SUB": "React · Angular",
+    "API": "API REST",
+    "API_SUB": "Node.js · Express",
+    "DATA": "DATOS",
+    "DATA_SUB": "MySQL · Sequelize",
+    "INTEGRATIONS": "INTEGRACIONES",
+    "INTEGRATIONS_SUB": "Twilio · Freshchat"
+  },
+  "PROJECTS": {
+    "LEAD": "Tres proyectos, con el problema que resolvían y cómo están armados.",
+    "PROBLEM": "Problema",
+    "SOLUTION": "Solución",
+    "REPO": "Ver repositorio",
+    "ITEMS": [
+      {
+        "ID": "catalog",
+        "TYPE": "B2B · SaaS privado",
+        "NAME": "CatalogStudio",
+        "LEDE": "Un gestor de catálogos para equipos de venta que armaban todo en hojas de cálculo.",
+        "PROBLEM": "Cada cambio de precio o producto obligaba a rehacer el documento a mano. Los catálogos se desactualizaban y nadie sabía cuál era la versión buena.",
+        "SOLUTION": "App privada con autenticación, propiedad por usuario, imágenes en Cloudinary y exportación de PDF con Puppeteer desde una API REST. El catálogo se genera desde los datos, no desde un archivo adjunto.",
+        "STACK": "React 19 · TypeScript · Vite · Tailwind v4 · shadcn/ui · TanStack Query · Node.js · Express · MongoDB · JWT · Cloudinary · Puppeteer",
+        "CHAIN": [
+          "Formulario → API REST → MongoDB",
+          "API REST → Cloudinary → PDF"
+        ],
+        "ARIA": "Flujo de CatalogStudio: formulario, API REST y MongoDB, con Cloudinary para imágenes y Puppeteer para exportar PDF.",
+        "LINKS": [
+          { "LABEL": "Ver repositorio", "HREF": "https://github.com/ManyHuer/catalog-studio-frontend" }
+        ]
+      },
+      {
+        "ID": "ivys",
+        "TYPE": "E-commerce · demo",
+        "NAME": "IvysMonster",
+        "LEDE": "Una SPA de e-commerce para practicar estado global, rutas y persistencia del carrito.",
+        "PROBLEM": "Quería un carrito que sobreviviera al refresh y a la navegación entre rutas, sin backend.",
+        "SOLUTION": "React 19, TypeScript, Vite, MUI y Bootstrap, con React Router 7 y el carrito persistido en el cliente. El foco está en el flujo de compra, no en la pasarela de pago.",
+        "STACK": "React 19 · TypeScript · Vite · MUI · Bootstrap · React Router 7",
+        "CHAIN": [
+          "Catálogo → Rutas → Carrito → localStorage"
+        ],
+        "ARIA": "Flujo de IvysMonster: catálogo, rutas, carrito y persistencia en localStorage.",
+        "LINKS": [
+          { "LABEL": "Ver repositorio", "HREF": "https://github.com/ManyHuer/IvysMonster" }
+        ]
+      },
+      {
+        "ID": "portfolio",
+        "TYPE": "Sitio personal · bilingüe",
+        "NAME": "mi-portafolio",
+        "LEDE": "Este sitio: un one-page en React con i18n y despliegue en AWS Amplify.",
+        "PROBLEM": "Los reclutadores leen en español o en inglés, y no quería dos copias del mismo contenido separándose con el tiempo.",
+        "SOLUTION": "React 19, Vite y Tailwind, con i18next para es/en y CSS para las transiciones. Desplegado en AWS Amplify Gen 3. Sin plantilla.",
+        "STACK": "React 19 · Vite · Tailwind · i18next · AWS Amplify Gen 3",
+        "CHAIN": [
+          "Interfaz → i18next → AWS Amplify"
+        ],
+        "ARIA": "Flujo de mi-portafolio: React 19, i18next y despliegue en AWS Amplify.",
+        "LINKS": [
+          { "LABEL": "Ver repositorio", "HREF": "https://github.com/ManyHuer/mi-portafolio" }
+        ]
+      }
+    ]
+  },
+  "DIAGRAMS": {
+    "P1_FORM": "FORMULARIO",
+    "P1_API": "API REST",
+    "P1_DB": "BASE DE DATOS",
+    "P1_IMG": "IMÁGENES",
+    "P1_EXPORT": "EXPORTACIÓN",
+    "P2_CATALOG": "CATÁLOGO",
+    "P2_ROUTES": "RUTAS",
+    "P2_CART": "CARRITO",
+    "P2_CART_VALUE": "Estado global",
+    "P2_PERSIST": "PERSISTENCIA",
+    "P3_UI": "INTERFAZ",
+    "P3_LANG": "IDIOMA",
+    "P3_DEPLOY": "DESPLIEGUE"
+  },
+  "EXPERIENCE": {
+    "JOBS": [
+      {
+        "COMPANY": "Garantía Leasing",
+        "ROLE": "Middle Full-Stack Developer",
+        "DATE": "abr 2026 - actualidad",
+        "PLACE": "Híbrido, Guadalajara",
+        "BULLETS": [
+          "APIs REST con Node.js, Express, Sequelize y MySQL bajo arquitectura por capas, con permisos por rol y migraciones versionadas.",
+          "Dashboards y vistas analíticas con AG Grid, ApexCharts, ECharts y Chart.js: series temporales, comparativos y conciliación de datos.",
+          "Integraciones con Freshchat, WhatsApp, Twilio, AWS S3 y Nodemailer; pruebas E2E con Playwright y Puppeteer.",
+          "IA aplicada con OpenAI, Google AI y LangChain para clasificación y generación de respuestas en flujos de atención."
+        ]
+      },
+      {
+        "COMPANY": "Fresh Funding",
+        "ROLE": "Middle Full-Stack Developer",
+        "DATE": "dic 2025 - abr 2026",
+        "PLACE": "Híbrido",
+        "BULLETS": [
+          "Dashboards de analítica interna con React, Angular y Material UI.",
+          "Tablas con AG Grid: paginación, filtros y exportación a Excel.",
+          "Visualización con ApexCharts y consumo de APIs REST."
+        ]
+      },
+      {
+        "COMPANY": "Fresh Funding",
+        "ROLE": "Full-Stack Developer",
+        "DATE": "mar 2025 - dic 2025",
+        "PLACE": "Híbrido",
+        "BULLETS": [
+          "Módulos de la plataforma transaccional con Angular y Node.js.",
+          "Integración de DocuSign, Twilio y Freshchat.",
+          "APIs REST y resolución de tickets en producción."
+        ]
+      },
+      {
+        "COMPANY": "Fresh Funding",
+        "ROLE": "Becario de desarrollo web",
+        "DATE": "abr 2024 - mar 2025",
+        "PLACE": "Zapopan, Jalisco",
+        "BULLETS": [
+          "Mantenimiento de interfaces y componentes reutilizables.",
+          "Consumo y desarrollo inicial de APIs REST.",
+          "Soporte a funcionalidades existentes y resolución de incidencias."
+        ]
+      }
+    ]
+  },
+  "TOOLS": {
+    "LEAD": "El stack que uso, agrupado por capa.",
+    "SKILLS": [
+      { "AREA": "Frontend", "ITEMS": ["Angular", "React", "TypeScript", "JavaScript", "Tailwind", "Material UI", "Bootstrap"] },
+      { "AREA": "Backend", "ITEMS": ["Node.js", "Express", "Sequelize", "APIs REST", "JWT", "permisos por rol", "PHP"] },
+      { "AREA": "Datos", "ITEMS": ["MySQL", "modelado", "migraciones versionadas", "AG Grid", "ApexCharts", "ECharts", "Chart.js"] },
+      { "AREA": "Integraciones", "ITEMS": ["Freshchat", "WhatsApp", "Twilio", "DocuSign", "AWS S3", "Nodemailer"] },
+      { "AREA": "IA aplicada", "ITEMS": ["OpenAI", "Google AI", "LangChain"] },
+      { "AREA": "Herramientas", "ITEMS": ["Git", "Postman", "Bruno", "Playwright", "Puppeteer", "Vitest", "Scrum"] }
+    ]
+  },
+  "ABOUT": {
+    "P1": "Empecé como becario en Fresh Funding en 2024. Hoy soy Middle Full-Stack en Garantía Leasing. En el camino aprendí que el frontend más limpio no arregla un flujo de negocio mal modelado.",
+    "P2": "En Garantía Leasing trabajo en un ecosistema interno: APIs con Node.js, Express, Sequelize y MySQL, permisos por rol, migraciones versionadas y tableros con AG Grid, ApexCharts y ECharts. También integro Freshchat, WhatsApp, Twilio, AWS S3 y Nodemailer, y automatizo pruebas con Playwright y Puppeteer.",
+    "P3": "En Fresh Funding trabajé en una plataforma transaccional: formularios de solicitud, seguimiento de estados, generación de documentos con DocuSign y comunicación con el cliente. Ahí aprendí que un formulario bonito no sirve si el flujo no cierra."
+  },
+  "CONTACT": {
+    "TITLE": "Si estás contratando para un rol Middle Full-Stack, escríbeme.",
+    "BODY": "Te contesto por correo o WhatsApp. También puedes descargar el CV completo.",
+    "EMAIL": "Correo",
+    "WHATSAPP": "WhatsApp",
+    "COPY": "Copiar",
+    "COPIED": "Copiado"
+  },
+  "FOOTER": {
+    "MADE": "Hecho con React, Vite y Tailwind. Desplegado en AWS Amplify.",
+    "TOP": "Volver arriba"
+  }
+}
