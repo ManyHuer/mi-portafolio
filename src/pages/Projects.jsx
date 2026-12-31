@@ -112,6 +112,8 @@ export default function Projects() {
               <article className="project project--row reveal" key={project.ID}>
                 <div className="project-body">
                   <ProjectMeta project={project} />
+                  <p className="project-stack">{project.STACK}</p>
+                  <ProjectLink project={project} />
                 </div>
                 <dl className="project-dl">
                   <div>
@@ -127,8 +129,6 @@ export default function Projects() {
                 <div className="project-art">
                   <PortfolioDiagram />
                 </div>
-                <p className="project-stack">{project.STACK}</p>
-                <ProjectLink project={project} />
               </article>
             );
           })}

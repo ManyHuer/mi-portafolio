@@ -43,10 +43,10 @@
     "LINE1": "Full-stack",
     "LINE2": "developer in",
     "LINE3": "Guadalajara.",
-    "SUB": "I build APIs, dashboards and workflows for platforms that run every day.",
-    "INTRO": "Two years in product. Now at Garantía Leasing; before at Fresh Funding. I work with Node.js, MySQL, React and Angular, plus the integrations that get a workflow to the finish line.",
+    "SUB": "More than two years building interfaces, APIs and data models for operational platforms.",
+    "INTRO": "I work with React and Angular on the client, and Node.js, Express, Sequelize and MySQL on the server. I have built dashboards with AG Grid, ApexCharts and ECharts, role-based permissions, versioned migrations and automated tests. I also integrate external services such as WhatsApp, Freshchat, DocuSign and language models.",
     "DIAGRAM_CAPTION": "System flow",
-    "DIAGRAM_ARIA": "Flow diagram: client, REST API, database and integrations, with events returning to the client."
+    "DIAGRAM_ARIA": "Flow diagram, read as a cycle: the client calls the REST API, the API reads and writes the database and calls external services (Meta, Freshchat, scraping and language models), and events return to the client."
   },
   "DIAGRAM": {
     "EVENTS": "EVENTS",
@@ -57,10 +57,11 @@
     "DATA": "DATA",
     "DATA_SUB": "MySQL · Sequelize",
     "INTEGRATIONS": "INTEGRATIONS",
-    "INTEGRATIONS_SUB": "Twilio · Freshchat"
+    "INTEGRATIONS_SUB": "Meta · Freshchat",
+    "INTEGRATIONS_SUB_2": "Scraping APIs · LLM"
   },
   "PROJECTS": {
-    "LEAD": "Three projects, with the problem they solved and how they are built.",
+    "LEAD": "These are some of the projects I have built on my own. You can see the code on GitHub.",
     "PROBLEM": "Problem",
     "SOLUTION": "Solution",
     "REPO": "View repository",
@@ -71,7 +72,7 @@
         "NAME": "CatalogStudio",
         "LEDE": "A catalog manager for sales teams that built everything in spreadsheets.",
         "PROBLEM": "Every price or product change meant rebuilding the document by hand. Catalogs went stale and nobody knew which version was current.",
-        "SOLUTION": "A private app with authentication, per-user ownership, Cloudinary images and PDF export with Puppeteer from a REST API. The catalog is generated from data, not from an attached file.",
+        "SOLUTION": "A private app with authentication and catalogs separated by user. Images live in Cloudinary and the API builds the PDF with Puppeteer from the database.",
         "STACK": "React 19 · TypeScript · Vite · Tailwind v4 · shadcn/ui · TanStack Query · Node.js · Express · MongoDB · JWT · Cloudinary · Puppeteer",
         "CHAIN": [
           "Form → REST API → MongoDB",
@@ -86,9 +87,9 @@
         "ID": "ivys",
         "TYPE": "E-commerce · demo",
         "NAME": "IvysMonster",
-        "LEDE": "An e-commerce SPA built to practice global state, routing and cart persistence.",
+        "LEDE": "An e-commerce store with a catalog, routes and a cart. I built it to understand how it works from the inside, and to see what happens to state when you move between screens.",
         "PROBLEM": "I wanted a cart that survived a refresh and navigation between routes, without a backend.",
-        "SOLUTION": "React 19, TypeScript, Vite, MUI and Bootstrap, with React Router 7 and the cart persisted on the client. The focus is the purchase flow, not the payment gateway.",
+        "SOLUTION": "React 19, TypeScript, Vite, MUI and Bootstrap. The cart lives on the client, so it survives a refresh and route changes. The payment gateway was left out.",
         "STACK": "React 19 · TypeScript · Vite · MUI · Bootstrap · React Router 7",
         "CHAIN": [
           "Catalog → Routes → Cart → localStorage"
@@ -102,9 +103,9 @@
         "ID": "portfolio",
         "TYPE": "Personal site · bilingual",
         "NAME": "mi-portafolio",
-        "LEDE": "This site: a one-page React portfolio with i18n, deployed on AWS Amplify.",
+        "LEDE": "The site you are reading. I built it to keep the CV, the projects and the code in one place, in Spanish and English.",
         "PROBLEM": "Recruiters read in Spanish or English, and I did not want two copies of the same content drifting apart.",
-        "SOLUTION": "React 19, Vite and Tailwind, with i18next for es/en and CSS for transitions. Deployed on AWS Amplify Gen 3. No template.",
+        "SOLUTION": "React 19, Vite and Tailwind, with i18next to show the same content in Spanish and English. The visual system is custom CSS, with no component library. The site is deployed on AWS Amplify Gen 3.",
         "STACK": "React 19 · Vite · Tailwind · i18next · AWS Amplify Gen 3",
         "CHAIN": [
           "Interface → i18next → AWS Amplify"
@@ -132,6 +133,7 @@
     "P3_DEPLOY": "DEPLOY"
   },
   "EXPERIENCE": {
+    "LEAD": "My experience has been in product: first a transactional platform, then an internal operations system.",
     "JOBS": [
       {
         "COMPANY": "Garantía Leasing",
@@ -139,10 +141,10 @@
         "DATE": "Apr 2026 - present",
         "PLACE": "Hybrid, Guadalajara",
         "BULLETS": [
-          "REST APIs with Node.js, Express, Sequelize and MySQL under a layered architecture, with role-based permissions and versioned migrations.",
-          "Dashboards and analytics views with AG Grid, ApexCharts, ECharts and Chart.js: time series, comparisons and data reconciliation.",
-          "Integrations with Freshchat, WhatsApp, Twilio, AWS S3 and Nodemailer; E2E tests with Playwright and Puppeteer.",
-          "Applied AI with OpenAI, Google AI and LangChain for classification and response generation in support flows."
+          "I design and maintain the REST APIs in Node.js, Express, Sequelize and MySQL, with role-based permissions and versioned migrations.",
+          "The dashboards run on AG Grid, ApexCharts, ECharts and Chart.js: time series, comparisons and reconciliation across sources.",
+          "I integrate Freshchat, WhatsApp, AWS S3 and Nodemailer, and automate the tests for critical flows with Playwright and Puppeteer.",
+          "In support flows I use OpenAI, Google AI and LangChain to classify messages and draft replies."
         ]
       },
       {
@@ -151,9 +153,9 @@
         "DATE": "Dec 2025 - Apr 2026",
         "PLACE": "Hybrid",
         "BULLETS": [
-          "Internal analytics dashboards with React, Angular and Material UI.",
-          "AG Grid tables: pagination, filters and Excel export.",
-          "ApexCharts visualization and REST API consumption."
+          "I built the internal analytics dashboards with React, Angular and Material UI.",
+          "I implemented the AG Grid tables with pagination, sorting, filters and Excel export.",
+          "With ApexCharts I built the charts and wired them to the REST APIs."
         ]
       },
       {
@@ -162,9 +164,9 @@
         "DATE": "Mar 2025 - Dec 2025",
         "PLACE": "Hybrid",
         "BULLETS": [
-          "Transactional platform modules with Angular and Node.js.",
-          "DocuSign, Twilio and Freshchat integrations.",
-          "REST APIs and production ticket resolution."
+          "I developed modules for the transactional platform with Angular and Node.js.",
+          "I integrated DocuSign and Freshchat into the platform.",
+          "I maintained the REST APIs and resolved production tickets."
         ]
       },
       {
@@ -173,39 +175,41 @@
         "DATE": "Apr 2024 - Mar 2025",
         "PLACE": "Zapopan, Jalisco",
         "BULLETS": [
-          "Interface and reusable component maintenance.",
-          "REST API consumption and initial development.",
-          "Support for existing features and incident resolution."
+          "I updated interfaces and reusable components.",
+          "I started out consuming REST APIs and then wrote my first ones.",
+          "I supported existing features and fixed incidents."
         ]
       }
     ]
   },
   "TOOLS": {
-    "LEAD": "The stack I use, grouped by layer.",
+    "LEAD": "I use these to build and maintain platforms.",
     "SKILLS": [
       { "AREA": "Frontend", "ITEMS": ["Angular", "React", "TypeScript", "JavaScript", "Tailwind", "Material UI", "Bootstrap"] },
       { "AREA": "Backend", "ITEMS": ["Node.js", "Express", "Sequelize", "REST APIs", "JWT", "role-based permissions", "PHP"] },
-      { "AREA": "Data", "ITEMS": ["MySQL", "modeling", "versioned migrations", "AG Grid", "ApexCharts", "ECharts", "Chart.js"] },
-      { "AREA": "Integrations", "ITEMS": ["Freshchat", "WhatsApp", "Twilio", "DocuSign", "AWS S3", "Nodemailer"] },
+      { "AREA": "Data", "ITEMS": ["MySQL", "modeling", "versioned migrations"] },
+      { "AREA": "Visualization", "ITEMS": ["AG Grid", "ApexCharts", "ECharts", "Chart.js"] },
+      { "AREA": "Integrations", "ITEMS": ["Freshchat", "WhatsApp", "DocuSign", "AWS S3", "Nodemailer"] },
       { "AREA": "Applied AI", "ITEMS": ["OpenAI", "Google AI", "LangChain"] },
-      { "AREA": "Tools", "ITEMS": ["Git", "Postman", "Bruno", "Playwright", "Puppeteer", "Vitest", "Scrum"] }
+      { "AREA": "Real-time and automation", "ITEMS": ["Socket.io", "Playwright", "Puppeteer"] },
+      { "AREA": "Tools", "ITEMS": ["Git", "Postman", "Bruno", "Qlik", "Scrum"] }
     ]
   },
   "ABOUT": {
-    "P1": "I joined Fresh Funding as an intern in 2024. Today I am a Middle Full-Stack developer at Garantía Leasing. Along the way I learned that a clean frontend does not fix a badly modeled business flow.",
-    "P2": "At Garantía Leasing I work on an internal ecosystem: Node.js, Express, Sequelize and MySQL APIs, role-based permissions, versioned migrations, and dashboards with AG Grid, ApexCharts and ECharts. I also integrate Freshchat, WhatsApp, Twilio, AWS S3 and Nodemailer, and automate tests with Playwright and Puppeteer.",
-    "P3": "At Fresh Funding I worked on a transactional platform: application forms, status tracking, DocuSign document generation, and customer communication. That is where I learned that a pretty form is useless if the flow does not close."
+    "P1": "I started as an intern at Fresh Funding, and since April 2026 I have been a Middle Full-Stack developer at Garantía Leasing. I studied Computer Engineering at the University of Guadalajara.",
+    "P2": "I work on the internal ecosystem of a leasing company: APIs, permissions, migrations and the dashboards the team uses. I spend more time on the backend than the frontend.",
+    "P3": "Before that, on a transactional platform, I saw up close what happens when a flow does not close. Since then I look at the whole flow before touching the interface."
   },
   "CONTACT": {
-    "TITLE": "If you are hiring for a Middle Full-Stack role, email me.",
-    "BODY": "I answer by email or WhatsApp. You can also download the full CV.",
+    "TITLE": "Are you hiring for a Middle Full-Stack role? Email me.",
+    "BODY": "I answer by email or WhatsApp.",
     "EMAIL": "Email",
     "WHATSAPP": "WhatsApp",
     "COPY": "Copy",
     "COPIED": "Copied"
   },
   "FOOTER": {
-    "MADE": "Built with React, Vite and Tailwind. Deployed on AWS Amplify.",
+    "MADE": "© 2026 Manuel García · Guadalajara, Jalisco",
     "TOP": "Back to top"
   }
 }

@@ -210,10 +210,23 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .d-index{font-family:var(--font-mono);font-size:9px;letter-spacing:.06em;fill:rgba(120,147,166,.8);text-anchor:end}
 .d-note{font-family:var(--font-mono);font-size:8.5px;letter-spacing:.1em;fill:rgba(120,147,166,.85)}
 .link{fill:none;stroke:rgba(120,147,166,.62);stroke-width:1.2}
-.link--dash{stroke-dasharray:4 4;stroke:rgba(120,147,166,.5)}
+.link--events{stroke:rgba(120,147,166,.62);stroke-dasharray:5 5}
+.link--trace{fill:none;stroke:rgba(232,230,223,.45);stroke-width:1.6;stroke-linecap:round;stroke-dasharray:2.5 13;pointer-events:none}
+.link--trace--proj{stroke-dasharray:2 6}
+.node-scan{fill:none;stroke:rgba(232,230,223,.18);stroke-width:1;stroke-linecap:round;stroke-dasharray:2 98;pointer-events:none}
 .js .flow{stroke-dasharray:1;stroke-dashoffset:1}
 .js .is-drawn .flow{animation:draw .95s var(--ease) forwards}
 @keyframes draw{to{stroke-dashoffset:0}}
+.js .is-drawn .link--trace{animation:trace 2.8s linear infinite}
+@keyframes trace{from{stroke-dashoffset:0}to{stroke-dashoffset:-15.5}}
+.js .is-drawn .link--trace.link--trace--proj{animation:trace-sm 1.8s linear infinite}
+@keyframes trace-sm{from{stroke-dashoffset:0}to{stroke-dashoffset:-8}}
+.js .node-scan{animation:scan 6.5s linear infinite}
+@keyframes scan{from{stroke-dashoffset:0}to{stroke-dashoffset:-100}}
+.js .link--events{opacity:0}
+.js .is-drawn .link--events{animation:event-in .6s var(--ease) .62s forwards,event-march 2.8s linear .9s infinite}
+@keyframes event-in{to{opacity:1}}
+@keyframes event-march{to{stroke-dashoffset:-10}}
 .pulse{animation:pulse 3.2s ease-in-out infinite}
 @keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
 
@@ -254,10 +267,11 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .project-cols .project-dl{margin-top:0}
 
 .project--row{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,1.1fr) minmax(0,.8fr);gap:32px;align-items:start}
+.project--row .project-body{display:flex;flex-direction:column;align-self:stretch;min-width:0}
+.project--row .project-stack{margin-top:auto}
+.project--row .project-link{align-self:start;margin-top:18px}
 .project--row .project-dl{margin-top:0}
 .project--row .project-art{align-self:stretch;display:grid;place-items:center}
-.project--row .project-link{grid-column:1/-1;margin-top:0}
-.project--row .project-stack{grid-column:1/-1;margin-top:4px}
 
 /* ---------- timeline ---------- */
 .timeline{position:relative;padding-left:26px}
@@ -279,7 +293,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 
 /* ---------- capability matrix ---------- */
 .matrix{border-top:1px solid var(--line-soft)}
-.m-row{display:grid;grid-template-columns:160px minmax(0,1fr);gap:24px;padding:20px 0;border-bottom:1px solid var(--line-soft)}
+.m-row{display:grid;grid-template-columns:224px minmax(0,1fr);gap:24px;padding:20px 0;border-bottom:1px solid var(--line-soft)}
 .m-row:last-child{border-bottom:0;padding-bottom:0}
 .m-key{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--steel);font-weight:400;padding-top:6px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
@@ -299,13 +313,14 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .contact-body{margin-top:16px;max-width:52ch;font-size:15px;color:var(--text-2)}
 .contact-list{margin-top:34px;border-top:1px solid var(--line-soft)}
 .contact-row{
-  display:grid;grid-template-columns:130px minmax(0,1fr) auto;gap:18px;align-items:center;
+  display:grid;grid-template-columns:130px auto minmax(0,1fr);gap:18px;align-items:center;
   padding:14px 0;border-bottom:1px solid var(--line-soft);
 }
 .contact-key{font-family:var(--font-mono);font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--steel)}
 .contact-val{font-size:15px;color:var(--bone);justify-self:start;border-bottom:1px solid transparent;transition:border-color .18s var(--ease),color .18s var(--ease);overflow-wrap:anywhere}
 .contact-val:hover{color:var(--signal);border-color:rgba(255,107,61,.5)}
 .copy{
+  justify-self:start;
   min-height:34px;padding:0 12px;border:1px solid var(--line);border-radius:var(--r);
   font-family:var(--font-mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-2);
   transition:border-color .18s var(--ease),color .18s var(--ease),background-color .18s var(--ease);
@@ -333,7 +348,11 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   html{scroll-behavior:auto}
   .js .reveal{opacity:1;transform:none;transition:none}
   .dot,.pulse{animation:none}
-  .js .flow{stroke-dasharray:none;stroke-dashoffset:0;animation:none}
+  .js .flow,.js .is-drawn .flow{stroke-dasharray:none;stroke-dashoffset:0;animation:none}
+  .js .link--events,.js .is-drawn .link--events{opacity:1;animation:none}
+  .js .link--trace,.js .is-drawn .link--trace{opacity:0;animation:none}
+  .js .node-scan{opacity:0;animation:none}
+  .js .is-drawn .link--trace.link--trace--proj{opacity:0;animation:none}
   .project:hover{transform:none}
 }
 
@@ -390,7 +409,12 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   .btn{min-height:48px}
   .project{padding:22px}
   .project--split{grid-template-columns:1fr;gap:24px}
-  .project--row{grid-template-columns:1fr;gap:24px}
+  .project--row{grid-template-columns:1fr;row-gap:0}
+  .project--row .project-body{display:contents}
+  .project--row .project-dl{margin-top:24px}
+  .project--row .chain--inline{margin-top:14px}
+  .project--row .project-stack{order:6;margin-top:22px}
+  .project--row .project-link{order:7;margin-top:18px}
   .project-art{padding:14px}
   .project-art,.project--row .project-art{display:none}
   .project-art .chain{display:block}

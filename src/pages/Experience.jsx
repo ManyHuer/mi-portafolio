@@ -12,6 +12,7 @@ export default function Experience() {
       <div className="wrap">
         <header className="sec-head">
           <RevealWords id="experiencia-title" text={t('NAV.EXPERIENCE')} />
+          <p className="sec-lead">{t('EXPERIENCE.LEAD')}</p>
         </header>
 
         <ol className="timeline">
